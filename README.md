@@ -43,6 +43,29 @@ For a published page, copy the file into your project instead of loading it from
 The free plugin [mint-threejs](https://github.com/mintdotgg/mint-threejs-skills/tree/main/plugins/mint-threejs) lets Claude build three.js games with these models, [like these](https://mintdotgg.github.io/mint-threejs-skills/).
 Sandboxes that reach nothing but GitHub, such as the one in Claude's chat, can clone this repository.
 
+### Search them from your agent, without an account
+
+The MCP server `https://mcp.mint.gg/mcp/library` searches these 272 models and 449 more: 351 realistic ones by [Poly Haven](https://polyhaven.com) and 98 museum scans of the
+[Smithsonian Institution](https://3d.si.edu). All of them are CC0, and people made or scanned every one.
+
+```bash
+claude mcp add --transport http mint-library https://mcp.mint.gg/mcp/library   # Claude Code
+codex mcp add mint-library --url https://mcp.mint.gg/mcp/library               # Codex
+```
+
+VS Code, in `.vscode/mcp.json`:
+
+```json
+{ "servers": { "mint-library": { "type": "http", "url": "https://mcp.mint.gg/mcp/library" } } }
+```
+
+| Tool | What it gives |
+| --- | --- |
+| `search_free_3d_models` | The closest models for one or two plain words, such as "pine tree": who made them, style, triangles, size in meters, a picture, the page and a direct link to the GLB |
+| `show_free_3d_model` | One model in a 3D viewer, in apps that can show one |
+
+The server belongs to [Mint](https://mint.gg/free-3d-models), like this repository. It asks for no name, key or sign-in and counts calls under a random session number.
+
 ## All models
 
 [Medieval and fantasy props and weapons](#medieval-and-fantasy-props-and-weapons) (38) · [Characters, robots and creatures](#characters-robots-and-creatures) (33) · [Buildings and architecture](#buildings-and-architecture) (27) · [Food and drinks](#food-and-drinks) (17) · [Sea life](#sea-life) (13) · [Christmas and winter holiday](#christmas-and-winter-holiday) (12) · [Trees](#trees) (12) · [Trains and public transport](#trains-and-public-transport) (11) · [Cars and road vehicles](#cars-and-road-vehicles) (10) · [Kitchen and tableware](#kitchen-and-tableware) (10) · [Street and city props](#street-and-city-props) (10) · [Farm animals](#farm-animals) (8) · [Hand and power tools](#hand-and-power-tools) (8) · [Toys and games](#toys-and-games) (8) · [Dinosaurs and prehistoric animals](#dinosaurs-and-prehistoric-animals) (7) · [Wild animals](#wild-animals) (6) · [Sports equipment](#sports-equipment) (5) · [Boats and ships](#boats-and-ships) (4) · [Camping and survival gear](#camping-and-survival-gear) (4) · [Construction and industrial](#construction-and-industrial) (4) · [Electronics and gadgets](#electronics-and-gadgets) (4) · [Pets](#pets) (4) · [Space and astronomy](#space-and-astronomy) (4) · [Medical and science lab](#medical-and-science-lab) (3) · [Bathroom and household items](#bathroom-and-household-items) (2) · [Furniture](#furniture) (2) · [Seasonal and celebration props](#seasonal-and-celebration-props) (2) · [Birds](#birds) (1) · [Insects and bugs](#insects-and-bugs) (1) · [Rocks and nature props](#rocks-and-nature-props) (1) · [Sci-fi props](#sci-fi-props) (1)
