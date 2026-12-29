@@ -64,6 +64,8 @@ VS Code, in `.vscode/mcp.json`:
 | `search_free_3d_models` | The closest models for one or two plain words, such as "pine tree": who made them, style, triangles, size in meters, a picture, the page and a direct link to the GLB |
 | `show_free_3d_model` | One model in a 3D viewer, in apps that can show one |
 
+Using Claude web or Desktop? [Add Mint Free 3D Models to Claude in 1 click](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Mint+Free+3D+Models&connectorUrl=https%3A%2F%2Fmcp.mint.gg%2Fmcp%2Flibrary) (no Mint account). On `https://mcp.mint.gg/mcp`, `search_free_3d_models`, `show_free_3d_model`, and `make_simple_3d_model` (parametric GLB/STL parts) all cost 0 Credits.
+
 The server belongs to [Mint](https://mint.gg/free-3d-models), like this repository. It asks for no name, key or sign-in and counts calls under a random session number.
 
 ## All models
