@@ -3,6 +3,8 @@
 272 low-poly 3D models for games, websites and prototypes, each one a single GLB file with its colors inside. People made all of them: 125 are by [Quaternius](https://quaternius.com) and 147
 by [Kenney](https://kenney.nl), who gave them away under CC0. You may use and change them, also in commercial work, without naming anybody.
 
+**New: [1,274 everyday objects](EVERYDAY.md)** in their real size, from houses and street lamps to fridges, coins and sailing ships, and 39 figures that walk, run, jump and fight.
+
 <p>
   <img src="thumbs/low-poly-knight-character.jpg" width="112" alt="Low-Poly Knight Character">
   <img src="thumbs/fantasy-treasure-chest.jpg" width="112" alt="Fantasy Treasure Chest">
@@ -17,10 +19,17 @@ They are plain glTF 2.0 with PNG pictures and without compression, so that three
 
 ## Get them
 
-All files, 33 MB:
+All files, about 140 MB:
 
 ```bash
 git clone --depth 1 https://github.com/mintdotgg/free-low-poly-models
+```
+
+Only the ones you need:
+
+```bash
+git clone --depth 1 --filter=blob:none --no-checkout https://github.com/mintdotgg/free-low-poly-models lp
+git -C lp checkout main -- glb/low-poly-red-barn.glb glb/knight.glb
 ```
 
 One file, straight into three.js:
@@ -35,7 +44,7 @@ For a published page, copy the file into your project instead of loading it from
 
 **Set the size.** Many files are scaled to 1.9 m on their longest side, a cookie as well as a barn. `sizeInFile` in models.json is the width, height and depth of the file, so the factor is the real height divided by the second number.
 
-**Set it on the floor.** The origin is often in the middle: raise the model until its lowest point is at 0. **Figures stand still:** no file has a skeleton. For figures that walk there are
+**Set it on the floor.** The origin is often in the middle: raise the model until its lowest point is at 0. **The figures below stand still.** 39 that walk are among the [everyday objects](EVERYDAY.md), and there are
 [five free animated characters](https://github.com/mintdotgg/free-animated-3d-characters).
 
 ## With Claude and other coding agents
