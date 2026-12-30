@@ -3,6 +3,8 @@
 272 low-poly 3D models for games, websites and prototypes, each one a single GLB file with its colors inside. People made all of them: 125 are by [Quaternius](https://quaternius.com) and 147
 by [Kenney](https://kenney.nl), who gave them away under CC0. You may use and change them, also in commercial work, without naming anybody.
 
+**Using an AI assistant?** [Connect Mint’s free MCP library](#search-them-from-your-agent-without-an-account) and try “Find a low-poly red barn, show it in 3D and give me the GLB.” No Mint account required.
+
 **New: [1,274 everyday objects](EVERYDAY.md)** in their real size, from houses and street lamps to fridges, coins and sailing ships, and 39 figures that walk, run, jump and fight.
 
 <p>
@@ -72,6 +74,12 @@ VS Code, in `.vscode/mcp.json`:
 | --- | --- |
 | `search_free_3d_models` | The closest models for one or two plain words, such as "pine tree": who made them, style, triangles, size in meters, a picture, the page and a direct link to the GLB |
 | `show_free_3d_model` | One model in a 3D viewer, in apps that can show one |
+
+### Try a search and preview
+
+1. Call `search_free_3d_models` with `{"query":"red barn","limit":3}`.
+2. Pass the matching result’s slug to `show_free_3d_model`. For this example, use `{"slug":"low-poly-red-barn"}`.
+3. Share the search result’s `glbUrl` for download and its `pageUrl` if the chat cannot display 3D. If the sandbox only reaches GitHub, the same barn is in [glb/low-poly-red-barn.glb](glb/low-poly-red-barn.glb).
 
 Using Claude web or Desktop? [Add Mint Free 3D Models to Claude in 1 click](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Mint+Free+3D+Models&connectorUrl=https%3A%2F%2Fmcp.mint.gg%2Fmcp%2Flibrary) (no Mint account). On `https://mcp.mint.gg/mcp`, `search_free_3d_models`, `show_free_3d_model`, and `make_simple_3d_model` (parametric GLB/STL parts) all cost 0 Credits.
 

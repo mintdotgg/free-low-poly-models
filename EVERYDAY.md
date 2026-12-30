@@ -4,6 +4,10 @@ Houses, street lamps, food, furniture, tools, ships, coins, gems, and 39 figures
 
 Each is one GLB file with its colors inside. **It has its real size in meters** (our estimate), stands on the ground at 0, and looks along +Z, so there is nothing to scale or to raise. [everyday.json](everyday.json) lists size, triangles, maker, pack and motions of each. The pictures are in `thumbs/`, as WebP.
 
+## Find a model with an assistant
+
+For the objects on this page, search [everyday.json](everyday.json) by name and use the file it lists. Mint’s free MCP library searches a separate collection of low-poly models, realistic objects and museum scans. [Connect your assistant and try a 3D preview](README.md#search-them-from-your-agent-without-an-account) with “Find a low-poly red barn, show it in 3D and give me the GLB.”
+
 ## Figures that move
 
 <p>
